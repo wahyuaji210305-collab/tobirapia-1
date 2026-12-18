@@ -6,5 +6,7 @@ services:
     buildCommand: ""
     startCommand: node server.js
     envVars:
-      - key: NODE_VERSION
-        value: "20"
+    - key: NODE_VERSION
+      value: "20"
+    - key: OWNER_CODE
+      value: "Tobira122"
